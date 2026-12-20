@@ -7,8 +7,8 @@ import { cn } from "@/lib/utils";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Avinash Kanumuru | Data Science Leader",
-  description: "Personal website of Avinash Kanumuru - Data Science Leader, Engineer and Tech Enthusiast.",
+  title: "Avinash Kanumuru | AI, Data Science & Engineering Leader",
+  description: "Avinash Kanumuru, Associate Director of AI at Best Buy India. 14+ years leading data science, AI and data engineering across retail, fintech and banking.",
   icons: {
     icon: "/avinash.jpg",
   },
