@@ -11,7 +11,7 @@ import { MastodonIcon, BlueskyIcon, MediumIcon } from "@/components/Icons";
 const navItems = [
     // { name: "Home", path: "/" },
     { name: "About", path: "/about" },
-    { name: "Blog", path: "/blog" },
+    { name: "Portfolio", path: "/portfolio" },
     // { name: "Contact", path: "/contact" },
 ];
 

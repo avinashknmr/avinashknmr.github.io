@@ -45,10 +45,10 @@ export function Hero() {
                             More About Me <ArrowRight size={18} className="ml-2" />
                         </Link>
                         <Link
-                            href="/blog"
+                            href="/portfolio"
                             className="inline-flex items-center justify-center px-6 py-3 rounded-full border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 font-medium transition-transform hover:scale-105 hover:bg-zinc-50 dark:hover:bg-zinc-800"
                         >
-                            Read My Blog
+                            View My Work
                         </Link>
                     </div>
                 </motion.div>
